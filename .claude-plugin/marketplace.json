@@ -1,0 +1,21 @@
+{
+  "name": "motion-tools-and-skills",
+  "owner": {
+    "name": "VisualxIntelligence",
+    "url": "https://github.com/VisualxIntelligence"
+  },
+  "metadata": {
+    "description": "Agent skills, tools and guides for AI-assisted motion design."
+  },
+  "plugins": [
+    {
+      "name": "motion-tools-and-skills",
+      "source": "./",
+      "description": "Agent skills, tools and guides for AI-assisted motion design.",
+      "strict": false,
+      "skills": [
+        "./skills/"
+      ]
+    }
+  ]
+}
